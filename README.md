@@ -1080,6 +1080,7 @@ Table of Contents
 - [MOOC - Web Development - Udacity](https://www.youtube.com/playlist?list=PLAwxTw4SYaPlLXUhUNt1wINWrrH9axjcI)
 - [Web Technologies Prof. Dr. Christoph Meinel - HPI](https://open.hpi.de/courses/webtech2015/items/4oqxq6euKfhXgHOMwFBxbn)
 - [Full Stack Open - University of Helsinki (Modern Web Development with React, Node.js, GraphQL, TypeScript)](https://fullstackopen.com/en/)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 17M+ structured CSV datasets via REST API and MCP.
 
 ------------------------------
 
